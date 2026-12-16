@@ -1,5 +1,6 @@
-
 # Recursive Web
+
+[Play the original](https://recursive.anormalm.com/original/) · [Play the archive game](https://recursive.anormalm.com/v2/) · [Project home](https://recursive.anormalm.com/)
 
 **Recursive Web** is a browser-based, multi-level puzzle website built as an ARG (Alternate Reality Game) experience.  
 Players progress through levels using clues, chaos, and console commands — all wrapped in retro-terminal aesthetics.
@@ -24,12 +25,11 @@ Players progress through levels using clues, chaos, and console commands — all
 
 ## Hosting
 
-Hosted via **GitHub Pages**:  
-**[→ Visit the game](https://anormalm.github.io/recursive-web/)**
+The original game also remains available at its [previous address](https://anormalm.com/recursive-web/).
 
 To host your own:
 ```bash
-git clone https://github.com/yourusername/recursive-web
+git clone https://github.com/Anormalm/recursive-web
 cd recursive-web
 # deploy to GitHub Pages from main branch
 ```
